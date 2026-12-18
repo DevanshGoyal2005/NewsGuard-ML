@@ -1,0 +1,25 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+
+# Secrets
+.env
+.env.*
+
+# Temporary files
+*.log
+
+# Processed datasets
+data/processed/
